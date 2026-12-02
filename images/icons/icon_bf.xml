@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="icon_bf.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="normal0000" x="141" y="0" width="154" height="86" frameX="2" frameY="-23" frameWidth="150" frameHeight="150"/>
+	<SubTexture name="loss0000" x="0" y="0" width="141" height="94" frameX="-9" frameY="-23" frameWidth="150" frameHeight="150"/>
+</TextureAtlas>

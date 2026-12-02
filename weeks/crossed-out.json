@@ -1,0 +1,50 @@
+{
+	"songs": [
+		[
+			"crossed-out",
+			"Indie_Cross",
+			[
+				213,
+		        95,
+		        86
+			]
+		],
+		[
+			"devils-gambit",
+			"NM_Cuphead",
+			[
+				255,
+		        0,
+		        102
+			]
+		],
+		[
+			"final-time",
+			"Sans",
+			[
+				0,
+				0,
+				0
+			]
+		]
+	],
+	"hiddenUntilUnlocked": false,
+	"hideFreeplay": false,
+	"weekBackground": "",
+	"difficulties": "hard",
+	"weekCharacters": [
+		"",
+		"",
+		""
+	],
+	"storyName": "week1",
+	"weekName": "crossed-out",
+	"freeplayColor": [
+		213,
+		95,
+		86
+	],
+	"hideStoryMode": true,
+	"weekBefore": "tutorial",
+	"startUnlocked": true
+}

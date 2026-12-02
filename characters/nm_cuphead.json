@@ -1,0 +1,187 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				31,
+				-58
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Right instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				136,
+				118
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Up instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				88,
+				-112
+			],
+			"anim": "dodge",
+			"fps": 24,
+			"name": "Dodgez instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				4,
+				5,
+				6,
+				7,
+				8,
+				3,
+				1,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-25,
+				-262
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "shot",
+			"indices": [
+				0,
+				1,
+				2,
+				2,
+				2
+			],
+			"name": "Beamm instance 1"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				14,
+				25
+			],
+			"anim": "attack",
+			"fps": 24,
+			"name": "Hadoken or Roundabout instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				135,
+				-140
+			],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "ShootLeft instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				33,
+				-62
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "ShootRight instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				127,
+				-19
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "ShootUp instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				33,
+				-83
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Down  instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				52,
+				-85
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "ShootDown instance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				200,
+				-117
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Left instance ",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Idle instance "
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/nightmare/Nightmare_Cuphead",
+	"position": [
+		20,
+		70
+	],
+	"healthicon": "NM_Cuphead",
+	"flip_x": false,
+	"healthbar_colors": [
+		171,
+		22,
+		74
+	],
+	"camera_position": [
+		170,
+		130
+	],
+	"sing_duration": 6.1,
+	"scale": 1.4
+}

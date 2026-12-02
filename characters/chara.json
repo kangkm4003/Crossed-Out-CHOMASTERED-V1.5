@@ -1,0 +1,144 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-2,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "0Idle instance "
+		},
+		{
+			"offsets": [
+				72,
+				-5
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "0EERR instance "
+		},
+		{
+			"offsets": [
+				-16,
+				-33
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "0Ouu instance "
+		},
+		{
+			"offsets": [
+				-38,
+				57
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "0UPPP instance "
+		},
+		{
+			"offsets": [
+				-35,
+				-2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "0EEEE instance "
+		},
+		{
+			"offsets": [
+				-23,
+				19
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "L-Miss instance "
+		},
+		{
+			"offsets": [
+				-35,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "D-Miss instance "
+		},
+		{
+			"offsets": [
+				-56,
+				113
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "U-Miss instance "
+		},
+		{
+			"offsets": [
+				16,
+				22
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "R-Miss instance "
+		},
+		{
+			"offsets": [
+				1117,
+				-11
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "attack",
+			"indices": [],
+			"name": "0BF attack copy instance "
+		},
+		{
+			"offsets": [
+				0,
+				42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "oof",
+			"indices": [],
+			"name": "gdgdg instance "
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Chara",
+	"position": [
+		-10,
+		350
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		640,
+		-70
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

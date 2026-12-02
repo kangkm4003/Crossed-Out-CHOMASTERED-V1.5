@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NOTE_fire.png">
+	<!-- Created with Adobe Animate version 22.0.0.93 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="oUCH purple 10000" x="2954" y="2161" width="396" height="362" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH purple 10001" x="3360" y="2161" width="396" height="332" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH purple 10002" x="10" y="2533" width="396" height="344" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH purple 10003" x="416" y="2533" width="396" height="350" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH purple 10004" x="822" y="2533" width="396" height="360" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH purple 10005" x="1228" y="2533" width="396" height="368" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH purple 10006" x="1634" y="2533" width="396" height="334" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH purple 10007" x="2040" y="2533" width="400" height="342" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH purple 10008" x="2450" y="2533" width="405" height="332" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+
+	<SubTexture name="oUCH blue 10000" x="2954" y="2161" width="396" height="362" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH blue 10001" x="3360" y="2161" width="396" height="332" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH blue 10002" x="10" y="2533" width="396" height="344" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH blue 10003" x="416" y="2533" width="396" height="350" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH blue 10004" x="822" y="2533" width="396" height="360" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH blue 10005" x="1228" y="2533" width="396" height="368" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH blue 10006" x="1634" y="2533" width="396" height="334" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH blue 10007" x="2040" y="2533" width="400" height="342" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH blue 10008" x="2450" y="2533" width="405" height="332" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+
+	<SubTexture name="oUCH green 10000" x="2954" y="2161" width="396" height="362" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH green 10001" x="3360" y="2161" width="396" height="332" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH green 10002" x="10" y="2533" width="396" height="344" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH green 10003" x="416" y="2533" width="396" height="350" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH green 10004" x="822" y="2533" width="396" height="360" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH green 10005" x="1228" y="2533" width="396" height="368" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH green 10006" x="1634" y="2533" width="396" height="334" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH green 10007" x="2040" y="2533" width="400" height="342" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH green 10008" x="2450" y="2533" width="405" height="332" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+
+	<SubTexture name="oUCH red 10000" x="2954" y="2161" width="396" height="362" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH red 10001" x="3360" y="2161" width="396" height="332" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH red 10002" x="10" y="2533" width="396" height="344" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH red 10003" x="416" y="2533" width="396" height="350" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH red 10004" x="822" y="2533" width="396" height="360" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH red 10005" x="1228" y="2533" width="396" height="368" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH red 10006" x="1634" y="2533" width="396" height="334" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH red 10007" x="2040" y="2533" width="400" height="342" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+	<SubTexture name="oUCH red 10008" x="2450" y="2533" width="405" height="332" frameX="0" frameY="0" frameWidth="405" frameHeight="368"/>
+</TextureAtlas>

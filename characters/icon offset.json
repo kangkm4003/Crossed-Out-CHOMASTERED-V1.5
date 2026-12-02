@@ -1,0 +1,56 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "normal",
+			"indices": [],
+			"name": "normal"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "win",
+			"indices": [],
+			"name": "win"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "loss",
+			"indices": [],
+			"name": "loss"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "icons/icon-Sans",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "bf",
+	"flip_x": false,
+	"healthbar_colors": [
+		2,
+		4,
+		10
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 1,
+	"scale": 1
+}

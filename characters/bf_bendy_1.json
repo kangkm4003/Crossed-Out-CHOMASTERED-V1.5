@@ -1,0 +1,122 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "BF annoyed instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				22,
+				-6
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "BF NOTE LEFT copy instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-27,
+				-35
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "BF NOTE DOWN copy instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-61,
+				54
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "BF NOTE UP copy instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-45,
+				-1
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "BF NOTE RIGHT copy instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				19
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "R-Miss instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-31,
+				-29
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "D-Miss instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-66,
+				107
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "U-Miss instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-33,
+				21
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "L-Miss instance ",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BF_FINAL",
+	"position": [
+		50,
+		410
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		150,
+		-180
+	],
+	"sing_duration": 4,
+	"scale": 1.5
+}

@@ -1,0 +1,155 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "BF idle dance instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				25,
+				-6
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "BF NOTE LEFT instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-31
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "BF NOTE DOWN instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-56,
+				57
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "BF NOTE UP instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-38,
+				3
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "BF NOTE RIGHT instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-31,
+				24
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "BF NOTE LEFT MISS instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-29,
+				-19
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "BF NOTE DOWN MISS instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-56,
+				17
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "BF NOTE UP MISS instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-60,
+				26
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "BF NOTE RIGHT MISS instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				44,
+				48
+			],
+			"anim": "hurt",
+			"fps": 24,
+			"name": "BF hit instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1084,
+				-3
+			],
+			"anim": "attack",
+			"fps": 24,
+			"name": "0BF attack instance ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-26,
+				-3
+			],
+			"anim": "dodge",
+			"fps": 24,
+			"name": "boyfriend dodge instance",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BoyFriend_Rain",
+	"position": [
+		-20,
+		350
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		630,
+		-140
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

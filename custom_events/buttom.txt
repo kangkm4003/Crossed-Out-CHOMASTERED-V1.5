@@ -1,0 +1,4 @@
+active bendy_run script
+
+true is active bendy_run script
+false is stop bendy_run script

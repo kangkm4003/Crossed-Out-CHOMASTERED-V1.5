@@ -1,0 +1,174 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-20,
+				20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right instance "
+		},
+		{
+			"offsets": [
+				30,
+				140
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up instance "
+		},
+		{
+			"offsets": [
+				140,
+				-30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "hurt",
+			"indices": [],
+			"name": "Ouch instance "
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				-16
+			],
+			"anim": "shot",
+			"fps": 24,
+			"name": "DIE BITCH instance 1",
+			"indices": [
+				0,
+				1,
+				2,
+				5,
+				8,
+				11,
+				14
+			]
+		},
+		{
+			"offsets": [
+				21,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "roundattack",
+			"indices": [],
+			"name": "Roundattack instance"
+		},
+		{
+			"offsets": [
+				371,
+				290
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "attack",
+			"indices": [],
+			"name": "Hadoken!! instance"
+		},
+		{
+			"offsets": [
+				140,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "Pewleft instance"
+		},
+		{
+			"offsets": [
+				-20,
+				30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "PewRight instance"
+		},
+		{
+			"offsets": [
+				40,
+				90
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "PewUp instance"
+		},
+		{
+			"offsets": [
+				-10,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down instance "
+		},
+		{
+			"offsets": [
+				0,
+				-30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "pewdown instance"
+		},
+		{
+			"offsets": [
+				150,
+				-10
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left instance "
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "1 instance ",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Cuphead Pissed",
+	"position": [
+		20,
+		350
+	],
+	"healthicon": "cuphead_angry",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		300,
+		-250
+	],
+	"sing_duration": 6.1,
+	"scale": 1.8
+}

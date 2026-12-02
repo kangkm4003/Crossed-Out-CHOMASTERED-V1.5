@@ -1,0 +1,5 @@
+Value 1 = how far it goes.
+
+Value 2 = time (higher = longer)
+
+It will kill BF..

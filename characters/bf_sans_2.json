@@ -1,0 +1,175 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-4,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [
+				16,
+				17,
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15
+			
+			],
+			"name": "0Idle instance 1"
+		},
+		{
+			"offsets": [
+				12,
+				-13
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "0EERR instance "
+		},
+		{
+			"offsets": [
+				-8,
+				-29
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "0Ouu instance "
+		},
+		{
+			"offsets": [
+				-49,
+				55
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "0UPPP instance "
+		},
+		{
+			"offsets": [
+				-35,
+				-6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "0EEEE instance"
+		},
+		{
+			"offsets": [
+				24,
+				68
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "Ouch instance "
+		},
+		{
+			"offsets": [
+				24,
+				68
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "Ouch instance "
+		},
+		{
+			"offsets": [
+				24,
+				68
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "Ouch instance "
+		},
+		{
+			"offsets": [
+				24,
+				68
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "Ouch instance "
+		},
+		{
+			"offsets": [
+				24,
+				68
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "hurt",
+			"indices": [],
+			"name": "Ouch instance "
+		},
+		{
+			"offsets": [
+				0,
+				-6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "pee",
+			"indices": [],
+			"name": "Pee instance"
+		},
+		{
+			"offsets": [
+				0,
+				-6
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "blue soul",
+			"indices": [],
+			"name": "Roses got me like instance"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/UT BF",
+	"position": [
+		-20,
+		350
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		-130,
+		120
+	],
+	"sing_duration": 4,
+	"scale": 1
+}
